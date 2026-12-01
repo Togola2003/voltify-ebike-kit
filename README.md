@@ -11,6 +11,8 @@
 
 <sub>Dépôt vitrine : ni code ni plans complets (projet entrepreneurial). Le prototype est en cours d'essais.</sub>
 
+**Fiche détaillée sur mon portfolio :** [togola-portfolio.vercel.app](https://togola-portfolio.vercel.app/fr/projects/voltify)
+
 ## En bref
 
 | | |
